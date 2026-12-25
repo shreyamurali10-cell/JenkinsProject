@@ -8,7 +8,9 @@ pipeline {
             steps { echo 'Building application' }
         }
         stage('Test') {
-            steps { bat 'python app.py' }
-        }
+    steps {
+        bat '"C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python312\\python.exe" app.py'
+    }
+}
     }
 }
