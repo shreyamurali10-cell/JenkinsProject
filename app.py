@@ -10,7 +10,7 @@ class Test(unittest.TestCase):
     def test_multiply(self): self.assertEqual(multiply(5,4),20)
 
 if __name__ == "__main__":
-    print("Student Calculator")
+    print("Student  new Calculator")
     print("Addition:",add(10,20))
     print("Subtraction:",subtract(20,10))
     print("Multiplication:",multiply(5,4))
